@@ -1,4 +1,7 @@
 #BlueJ package file
+dependency1.from=Parking
+dependency1.to=Vehiculo
+dependency1.type=UsesDependency
 objectbench.height=103
 objectbench.width=1511
 package.divider.horizontal=0.6
@@ -9,7 +12,7 @@ package.editor.x=0
 package.editor.y=0
 package.frame.height=830
 package.frame.width=1550
-package.numDependencies=0
+package.numDependencies=1
 package.numTargets=2
 package.showExtends=true
 package.showUses=true

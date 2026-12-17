@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ControladorParking
+comment1.params=
+comment1.target=ControladorParking()
+comment2.params=matricula\ marca\ modelo\ dia\ mes\ anio\ hora\ minuto
+comment2.target=int\ meterVehiculo(java.lang.String,\ java.lang.String,\ java.lang.String,\ byte,\ byte,\ int,\ byte,\ byte)
+comment3.params=matricula
+comment3.target=boolean\ sacarVehiculo(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String[]\ verListaVehiculos()
+comment5.params=matricula\ minutos
+comment5.target=float\ calcularPrecio(java.lang.String,\ int)
+numComments=6

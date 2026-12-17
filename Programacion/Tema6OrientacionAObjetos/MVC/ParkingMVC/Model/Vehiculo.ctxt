@@ -1,6 +1,5 @@
 #BlueJ class context
 comment0.target=Vehiculo
-comment0.text=\r\n\ Write\ a\ description\ of\ class\ Vehiculo\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
 comment1.params=matricula\ marca\ modelo\ diaEntrada\ mesEntrada\ anioEntrada\ horaEntrada\ minutoEntrada
 comment1.target=Vehiculo(java.lang.String,\ java.lang.String,\ java.lang.String,\ byte,\ byte,\ int,\ byte,\ byte)
 comment10.params=diaEntrada
@@ -21,6 +20,8 @@ comment17.params=
 comment17.target=byte\ getMinutoEntrada()
 comment18.params=minutoEntrada
 comment18.target=void\ setMinutoEntrada(byte)
+comment19.params=
+comment19.target=java.lang.String\ toString()
 comment2.params=minutes
 comment2.target=float\ getPayment(int)
 comment3.params=
@@ -37,4 +38,4 @@ comment8.params=modelo
 comment8.target=void\ setModelo(java.lang.String)
 comment9.params=
 comment9.target=byte\ getDiaEntrada()
-numComments=19
+numComments=20

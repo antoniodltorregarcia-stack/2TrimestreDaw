@@ -1,12 +1,5 @@
 package Model;
 
-
-/**
- * Write a description of class Vehiculo here.
- * 
- * @author (your name) 
- * @version (a version number or a date)
- */
 public class Vehiculo {
     private String matricula;
     private String marca;
@@ -31,22 +24,21 @@ public class Vehiculo {
     public float getPayment(int minutes) {
         float coste = 0;
         
-        //Falta el bucle
-        
-        if (minutes >= 1440) {
-            minutes -= 1440;
-            coste += 20;
-        } else if (minutes >= 60) {
-            minutes -= 60;
-            coste += 2;
-        } else {
-            minutes -= 1;
-            coste += 0.04;
+        while (minutes > 0) {
+            if (minutes >= 1440) {
+                minutes -= 1440;
+                coste += 20;
+            } else if (minutes >= 60) {
+                minutes -= 60;
+                coste += 2;
+            } else {
+                minutes -= 1;
+                coste += 0.04f; // La 'f' es obligatoria en Java para los float
+            }
         }
         
         return coste;
     }
-    
     
     public String getMatricula() {
         return matricula;
@@ -56,7 +48,7 @@ public class Vehiculo {
         this.matricula = matricula;
     }
     
-        public String getMarca() {
+    public String getMarca() {
         return marca;
     }
 
@@ -111,6 +103,11 @@ public class Vehiculo {
     public void setMinutoEntrada(byte minutoEntrada) {
         this.minutoEntrada = minutoEntrada;
     }
-
-
+    
+    @Override
+    public String toString() {
+        return "Matrícula: " + matricula + " | Marca: " + marca + " | Modelo: " + modelo + 
+               " | Fecha: " + diaEntrada + "/" + mesEntrada + "/" + anioEntrada + 
+               " | Hora: " + horaEntrada + ":" + minutoEntrada;
+    }
 }
