@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Funciones1
+comment0.text=\r\n\ Aqu\u00ED\ se\ incluyen\ funciones\ utiles\ para\ uso\ r\u00E1pido\r\n\ \r\n\ @author\ (Tony)\ \r\n\ @version\ (FuncionesUtilesParaCopiar)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ refrescarPantalla()
+comment3.params=
+comment3.target=boolean\ esPar()
+comment4.params=
+comment4.target=boolean\ esPrimo()
+comment5.params=
+comment5.target=double\ calcularMedia()
+comment6.params=
+comment6.target=int\ calcularPotencia()
+comment7.params=
+comment7.target=int\ cantidadEntreN()
+comment8.params=
+comment8.target=void\ conversorTiempo()
+comment9.params=
+comment9.target=char\ letraDNI()
+numComments=10
